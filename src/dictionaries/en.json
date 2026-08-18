@@ -1,0 +1,54 @@
+{
+  "nav": {
+    "services": "Services",
+    "projects": "Projects",
+    "labs": "Labs",
+    "community": "Community",
+    "blog": "Blog",
+    "about": "About",
+    "careers": "Careers",
+    "contact": "Let's Talk"
+  },
+  "home": {
+    "badge": "Pioneering Azerbaijan's AI Future",
+    "title1": "We Build The",
+    "title2": "Future Ecosystem",
+    "desc": "Cervision is an innovation hub, AI studio, and venture builder. We transform bold ideas into industry-leading digital products and thriving startups.",
+    "explore": "Explore Our Work",
+    "partner": "Partner With Us",
+    "stats": {
+      "startups": "Startups Launched",
+      "enterprise": "Enterprise Solutions",
+      "value": "Value Generated",
+      "community": "Community Members"
+    },
+    "about": {
+      "title1": "More than an agency.",
+      "title2": "An Innovation Studio.",
+      "desc": "We operate at the intersection of product design, artificial intelligence, and startup building. We don't just execute client briefs; we co-found, invest, and build the future.",
+      "features": {
+        "f1_title": "AI & Automation",
+        "f1_desc": "Deploying intelligent agents, predictive models, and LLM-powered infrastructure for businesses.",
+        "f2_title": "Venture Building",
+        "f2_desc": "Incubating internal ideas into scalable startups with dedicated product teams and funding.",
+        "f3_title": "Ecosystem & Community",
+        "f3_desc": "Nurturing the next generation of tech talent through internships, hackathons, and open labs."
+      },
+      "learnMore": "Learn more"
+    }
+  },
+  "footer": {
+    "cta_title": "Ready to build the future?",
+    "cta_desc": "Let's discuss how Cervision can accelerate your innovation journey.",
+    "cta_btn": "Start a Conversation",
+    "desc": "Azerbaijan's leading Innovation Ecosystem, AI Studio, and Venture Builder.",
+    "sections": {
+      "company": "Company",
+      "ecosystem": "Ecosystem",
+      "resources": "Resources"
+    },
+    "rights": "All rights reserved.",
+    "privacy": "Privacy",
+    "terms": "Terms"
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "nav": {
+    "services": "Xizmatlar",
+    "projects": "Loyihalar",
+    "labs": "Labs",
+    "community": "Jamiyat",
+    "blog": "Blog",
+    "about": "Biz haqimizda",
+    "careers": "Karyera",
+    "contact": "Biz bilan bog'lanish"
+  },
+  "home": {
+    "badge": "Ozarbayjonning sun'iy intellekt kelajagiga kashshof",
+    "title1": "Biz Kelajak Ekologik Tizimini",
+    "title2": "Qurmoqdamiz",
+    "desc": "Cervision innovatsiya markazi, sun'iy intellekt studiyasi va startap yaratuvchisidir. Biz dadil g'oyalarni sanoatning yetakchi raqamli mahsulotlariga va muvaffaqiyatli startaplarga aylantiramiz.",
+    "explore": "Ishlarimizni ko'ring",
+    "partner": "Biz bilan hamkorlik",
+    "stats": {
+      "startups": "Yaratilgan Startaplar",
+      "enterprise": "Korporativ Yechimlar",
+      "value": "Yaratilgan Qiymat",
+      "community": "Jamiyat A'zolari"
+    },
+    "about": {
+      "title1": "Agentlikdan ham ko'proq.",
+      "title2": "Innovatsiya studiyasi.",
+      "desc": "Biz mahsulot dizayni, sun'iy intellekt va startap yaratish chorrahasida ishlaymiz. Biz shunchaki mijozlar buyurtmalarini bajarmaymiz; biz hamkorlikda asos solamiz, sarmoya kiritamiz va kelajakni quramiz.",
+      "features": {
+        "f1_title": "AI va Avtomatlashtirish",
+        "f1_desc": "Korxonalar uchun aqlli agentlar, bashorat qilish modellari va LLM-ga asoslangan infratuzilmani joriy etish.",
+        "f2_title": "Venture Building",
+        "f2_desc": "Maxsus mahsulot guruhlari va moliyalashtirish bilan ichki g'oyalarni kengaytiriladigan startaplarga aylantirish.",
+        "f3_title": "Ekologik tizim va Jamiyat",
+        "f3_desc": "Amaliyotlar, xakatonlar va ochiq laboratoriyalar orqali kelajak avlod texnologiya iste'dodlarini tarbiyalash."
+      },
+      "learnMore": "Ko'proq o'rganing"
+    }
+  },
+  "footer": {
+    "cta_title": "Kelajakni qurishga tayyormisiz?",
+    "cta_desc": "Keling, Cervision sizning innovatsion sayohatingizni qanday tezlashtirishi mumkinligini muhokama qilaylik.",
+    "cta_btn": "Suhbatni Boshlang",
+    "desc": "Ozarbayjonning yetakchi Innovatsiya Ekotizimi, AI Studiyasi va Venture Builderi.",
+    "sections": {
+      "company": "Kompaniya",
+      "ecosystem": "Ekotizim",
+      "resources": "Resurslar"
+    },
+    "rights": "Barcha huquqlar himoyalangan.",
+    "privacy": "Maxfiylik",
+    "terms": "Shartlar"
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "nav": {
+    "services": "Xidmətlər",
+    "projects": "Layihələr",
+    "labs": "Labs",
+    "community": "İcma",
+    "blog": "Bloq",
+    "about": "Haqqımızda",
+    "careers": "Karyera",
+    "contact": "Bizimlə Əlaqə"
+  },
+  "home": {
+    "badge": "Azərbaycanın AI Gələcəyini Qururuq",
+    "title1": "Gələcəyin Ekosistemini",
+    "title2": "Biz İnşa Edirik",
+    "desc": "Cervision - innovasiya mərkəzi, süni intellekt studiyası və startap qurucusudur. Biz cəsarətli ideyaları sənayedə qabaqcıl rəqəmsal məhsullara və uğurlu startaplara çeviririk.",
+    "explore": "İşlərimizi Kəşf Et",
+    "partner": "Bizimlə Tərəfdaş Ol",
+    "stats": {
+      "startups": "Yaradılan Startap",
+      "enterprise": "Korporativ Həll",
+      "value": "Yaradılan Dəyər",
+      "community": "İcma Üzvü"
+    },
+    "about": {
+      "title1": "Agentlikdən daha çoxu.",
+      "title2": "İnnovasiya Studiyası.",
+      "desc": "Biz məhsul dizaynı, süni intellekt və startap quruculuğunun kəsişməsində fəaliyyət göstəririk. Müştəri sifarişlərini sadəcə icra etmirik; biz gələcəyi birgə təsis edir, investisiya yatırır və inşa edirik.",
+      "features": {
+        "f1_title": "AI və Avtomatlaşdırma",
+        "f1_desc": "Müəssisələr üçün intellektual agentlərin, proqnozlaşdırma modellərinin və LLM əsaslı infrastrukturun tətbiqi.",
+        "f2_title": "Venture Building",
+        "f2_desc": "Daxili ideyaları xüsusi məhsul komandaları və maliyyələşdirmə ilə genişlənə bilən startaplara çevirmək.",
+        "f3_title": "Ekosistem və İcma",
+        "f3_desc": "Təcrübə proqramları, hakatonlar və açıq laboratoriyalar vasitəsilə gələcək nəsil texnologiya istedadlarının yetişdirilməsi."
+      },
+      "learnMore": "Daha ətraflı"
+    }
+  },
+  "footer": {
+    "cta_title": "Gələcəyi qurmağa hazırsınız?",
+    "cta_desc": "Cervision-un sizin innovasiya səyahətinizi necə sürətləndirə biləcəyini müzakirə edək.",
+    "cta_btn": "Söhbətə Başla",
+    "desc": "Azərbaycanın qabaqcıl İnnovasiya Ekosistemi, AI Studiyası və Venture Builder-i.",
+    "sections": {
+      "company": "Şirkət",
+      "ecosystem": "Ekosistem",
+      "resources": "Resurslar"
+    },
+    "rights": "Bütün hüquqlar qorunur.",
+    "privacy": "Məxfilik",
+    "terms": "Şərtlər"
+  }
+}

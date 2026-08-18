@@ -1,0 +1,54 @@
+{
+  "nav": {
+    "services": "Diensten",
+    "projects": "Projecten",
+    "labs": "Labs",
+    "community": "Gemeenschap",
+    "blog": "Blog",
+    "about": "Over ons",
+    "careers": "Carrières",
+    "contact": "Laten we praten"
+  },
+  "home": {
+    "badge": "Pionieren in de AI-toekomst van Azerbeidzjan",
+    "title1": "Wij Bouwen Het",
+    "title2": "Toekomstige Ecosysteem",
+    "desc": "Cervision is een innovatiehub, AI-studio en venture builder. Wij transformeren gedurfde ideeën in toonaangevende digitale producten en bloeiende startups.",
+    "explore": "Ontdek Ons Werk",
+    "partner": "Word Onze Partner",
+    "stats": {
+      "startups": "Gelanceerde Startups",
+      "enterprise": "Bedrijfsoplossingen",
+      "value": "Gegenereerde Waarde",
+      "community": "Gemeenschapsleden"
+    },
+    "about": {
+      "title1": "Meer dan een bureau.",
+      "title2": "Een Innovatiestudio.",
+      "desc": "Wij opereren op het snijvlak van productontwerp, kunstmatige intelligentie en startup-ontwikkeling. We voeren niet zomaar klantopdrachten uit; we zijn medeoprichters, we investeren en bouwen aan de toekomst.",
+      "features": {
+        "f1_title": "AI & Automatisering",
+        "f1_desc": "Implementatie van intelligente agenten, voorspellende modellen en door LLM aangedreven infrastructuur voor bedrijven.",
+        "f2_title": "Venture Building",
+        "f2_desc": "Het incuberen van interne ideeën tot schaalbare startups met toegewijde productteams en financiering.",
+        "f3_title": "Ecosysteem & Gemeenschap",
+        "f3_desc": "Het koesteren van de volgende generatie techtalent door middel van stages, hackathons en open labs."
+      },
+      "learnMore": "Meer informatie"
+    }
+  },
+  "footer": {
+    "cta_title": "Klaar om de toekomst te bouwen?",
+    "cta_desc": "Laten we bespreken hoe Cervision uw innovatiereis kan versnellen.",
+    "cta_btn": "Begin een Gesprek",
+    "desc": "Azerbeidzjans toonaangevende Innovatie-ecosysteem, AI Studio en Venture Builder.",
+    "sections": {
+      "company": "Bedrijf",
+      "ecosystem": "Ecosysteem",
+      "resources": "Bronnen"
+    },
+    "rights": "Alle rechten voorbehouden.",
+    "privacy": "Privacy",
+    "terms": "Voorwaarden"
+  }
+}

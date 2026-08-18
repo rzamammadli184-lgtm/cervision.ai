@@ -1,0 +1,54 @@
+{
+  "nav": {
+    "services": "Dienstleistungen",
+    "projects": "Projekte",
+    "labs": "Labs",
+    "community": "Gemeinschaft",
+    "blog": "Blog",
+    "about": "Über uns",
+    "careers": "Karriere",
+    "contact": "Lass uns reden"
+  },
+  "home": {
+    "badge": "Pionier der KI-Zukunft Aserbaidschans",
+    "title1": "Wir Bauen Das",
+    "title2": "Zukünftige Ökosystem",
+    "desc": "Cervision ist ein Innovationszentrum, KI-Studio und Venture Builder. Wir verwandeln mutige Ideen in branchenführende digitale Produkte und florierende Startups.",
+    "explore": "Entdecke unsere Arbeit",
+    "partner": "Werde Partner",
+    "stats": {
+      "startups": "Gestartete Startups",
+      "enterprise": "Unternehmenslösungen",
+      "value": "Generierter Wert",
+      "community": "Gemeinschaftsmitglieder"
+    },
+    "about": {
+      "title1": "Mehr als eine Agentur.",
+      "title2": "Ein Innovationsstudio.",
+      "desc": "Wir arbeiten an der Schnittstelle von Produktdesign, künstlicher Intelligenz und Startup-Aufbau. Wir führen nicht nur Kundenaufträge aus; wir sind Mitgründer, investieren und bauen die Zukunft.",
+      "features": {
+        "f1_title": "KI & Automatisierung",
+        "f1_desc": "Einsatz intelligenter Agenten, prädiktiver Modelle und LLM-gestützter Infrastruktur für Unternehmen.",
+        "f2_title": "Venture Building",
+        "f2_desc": "Inkubation interner Ideen zu skalierbaren Startups mit dedizierten Produktteams und Finanzierung.",
+        "f3_title": "Ökosystem & Gemeinschaft",
+        "f3_desc": "Förderung der nächsten Generation von Tech-Talenten durch Praktika, Hackathons und offene Labore."
+      },
+      "learnMore": "Mehr erfahren"
+    }
+  },
+  "footer": {
+    "cta_title": "Bereit, die Zukunft zu bauen?",
+    "cta_desc": "Lassen Sie uns besprechen, wie Cervision Ihre Innovationsreise beschleunigen kann.",
+    "cta_btn": "Gespräch beginnen",
+    "desc": "Aserbaidschans führendes Innovations-Ökosystem, KI-Studio und Venture Builder.",
+    "sections": {
+      "company": "Unternehmen",
+      "ecosystem": "Ökosystem",
+      "resources": "Ressourcen"
+    },
+    "rights": "Alle Rechte vorbehalten.",
+    "privacy": "Datenschutz",
+    "terms": "Bedingungen"
+  }
+}

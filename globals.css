@@ -1,0 +1,157 @@
+@import "tailwindcss";
+
+@theme {
+  --color-brand: #FFB020;
+  --color-brand-light: #FFC04D;
+  --color-brand-dark: #cc8d1a;
+  
+  --color-bg-primary: #000000;
+  --color-bg-secondary: #0a0a0a;
+  --color-bg-tertiary: #111111;
+  
+  --color-text-primary: #ffffff;
+  --color-text-secondary: #a1a1aa;
+  --color-text-muted: #71717a;
+  
+  --color-border: rgba(255, 255, 255, 0.08);
+  --color-border-light: rgba(255, 255, 255, 0.15);
+  --color-glass: rgba(255, 255, 255, 0.03);
+  --color-glass-hover: rgba(255, 255, 255, 0.06);
+  
+  --font-sans: var(--font-poppins), Poppins, system-ui, sans-serif;
+}
+
+@layer base {
+  * {
+    scrollbar-width: thin;
+    scrollbar-color: rgba(255, 255, 255, 0.1) transparent;
+  }
+
+  body {
+    @apply bg-bg-primary text-text-primary font-sans antialiased;
+  }
+  
+  ::selection {
+    background-color: #FFB020;
+    color: #000;
+  }
+}
+
+@layer utilities {
+  .glass-panel {
+    background: rgba(255, 255, 255, 0.03);
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+  }
+  
+  .glass-panel-hover {
+    background: rgba(255, 255, 255, 0.03);
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    transition: all 0.3s ease;
+  }
+
+  .glass-panel-hover:hover {
+    background: rgba(255, 255, 255, 0.06);
+    border-color: rgba(255, 176, 32, 0.3);
+    transform: translateY(-2px);
+  }
+  
+  .text-gradient {
+    background: linear-gradient(135deg, #FFB020 0%, #FFC04D 50%, #FFD060 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+
+  .text-gradient-white {
+    background: linear-gradient(180deg, #ffffff 0%, #a1a1aa 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+
+  .glow-brand {
+    box-shadow: 0 0 60px rgba(255, 176, 32, 0.15), 0 0 120px rgba(255, 176, 32, 0.05);
+  }
+
+  .section-padding {
+    @apply px-4 sm:px-6 lg:px-8;
+  }
+}
+
+/* Smooth scrolling */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Mobile menu animation */
+.mobile-menu-enter {
+  animation: slideDown 0.3s ease forwards;
+}
+
+@keyframes slideDown {
+  from {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Animated gradient background */
+@keyframes gradientShift {
+  0%, 100% { transform: translate(0, 0) scale(1); }
+  33% { transform: translate(30px, -30px) scale(1.1); }
+  66% { transform: translate(-20px, 20px) scale(0.95); }
+}
+
+.animate-gradient-shift {
+  animation: gradientShift 15s ease-in-out infinite;
+}
+
+/* ═══════════════════════════════════════════════
+   CERVISION MOTION SYSTEM
+   ─────────────────────────────────────────────
+   All keyframe animations. No inline styles.
+   Respects prefers-reduced-motion.
+═══════════════════════════════════════════════ */
+
+/* Ambient glow pulse (AmbientBackground.tsx) */
+@keyframes ambientPulse {
+  from { opacity: 0.025; transform: translateX(-50%) scaleX(1);    }
+  to   { opacity: 0.055; transform: translateX(-50%) scaleX(1.15); }
+}
+
+/* Fade-in utility for lightweight non-framer needs */
+@keyframes cvFadeIn {
+  from { opacity: 0; transform: translateY(4px); }
+  to   { opacity: 1; transform: translateY(0);   }
+}
+.animate-fadeIn {
+  animation: cvFadeIn 0.22s cubic-bezier(0, 0, 0.2, 1) both;
+}
+
+/* Live indicator — one short pulse on update, then static */
+@keyframes cvLivePing {
+  0%   { transform: scale(1);    opacity: 1; }
+  70%  { transform: scale(2.2);  opacity: 0; }
+  100% { transform: scale(2.2);  opacity: 0; }
+}
+.live-ping {
+  animation: cvLivePing 1.4s cubic-bezier(0, 0, 0.2, 1) 1;
+}
+
+/* Reduce all motion when system pref is set */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration:   0.01ms !important;
+    animation-iteration-count: 1  !important;
+    transition-duration:  0.01ms !important;
+  }
+  [data-ambient] { display: none !important; }
+}
